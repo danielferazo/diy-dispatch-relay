@@ -1,0 +1,17 @@
+{
+  "name": "diy-dispatch-relay",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun run src/index.ts",
+    "tunnel": "./setup-tunnel.sh"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "dependencies": {},
+  "engines": {
+    "bun": ">=1.0"
+  }
+}
